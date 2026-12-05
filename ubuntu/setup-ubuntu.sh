@@ -99,6 +99,10 @@ if ! cargo nextest --version >/dev/null 2>&1; then
     cargo install cargo-nextest
 fi
 
+if ! cargo generate --version >/dev/null 2>&1; then
+  cargo install cargo-generate
+fi
+
 if ! has fnm; then
     curl -fsSL https://fnm.vercel.app/install | bash -s -- --install-dir "$HOME/.local/share/fnm" --skip-shell
 fi
