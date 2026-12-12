@@ -7,3 +7,6 @@ export ZSH_PLUGINS_EXTRA="kubectl"
 
 # Pi
 export PATH="/home/ben/.local/share/fnm/node-versions/v24.20.0/installation/bin:$PATH"
+
+# Pi Web
+export PATH="/home/ben/.local/share/pi-web/locked/bin:$PATH"

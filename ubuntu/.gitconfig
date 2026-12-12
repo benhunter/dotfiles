@@ -11,6 +11,9 @@
 [interactive]
     diffFilter = delta --color-only
 
+[init]
+	defaultBranch = main
+
 [delta]
     navigate = true    # use n and N to move between diff sections
 
@@ -20,6 +23,8 @@
 
 [merge]
     conflictstyle = zdiff3
+	tool = ec
 
-[init]
-	defaultBranch = main
+[mergetool "ec"]
+	cmd = ec \"$BASE\" \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
+	trustExitCode = true
